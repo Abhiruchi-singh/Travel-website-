@@ -65,10 +65,10 @@ export const IMG = {
     g3: pex(2592003, 800, 600),
   },
   ladakh: {
-    main: unsplash('1626621341517-bbf3d9990a23'),
-    g1: unsplash('1506905925346-21bda4d32df4', 800, 600),
-    g2: pex(1366919, 800, 600),
-    g3: pex(1784591, 800, 600),
+    main: local('ladakh-mountains.jpg'),
+    g1: local('ladakh-bike.jpg'),
+    g2: local('ladakh-stone.jpg'),
+    g3: local('ladakh-lake.jpg'),
   },
 
   udaipur: {
@@ -78,10 +78,10 @@ export const IMG = {
     g3: unsplash('1599661046289-e31897846e41', 800, 600),
   },
   jaisalmer: {
-    main: pex(912050),
-    g1: pex(1024975, 800, 600),
-    g2: pex(912050, 800, 600),
-    g3: pex(1024975, 800, 600),
+    main: local('jaisalmer-camel.jpg'),
+    g1: local('jaisalmer-desert.jpg'),
+    g2: local('jaisalmer-dunes.jpg'),
+    g3: local('jaisalmer-camel.jpg'),
   },
   shimla: {
     main: pex(1365425),
