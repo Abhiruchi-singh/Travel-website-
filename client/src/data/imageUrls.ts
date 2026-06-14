@@ -80,7 +80,7 @@ export const IMG = {
   jaisalmer: {
     main: local('jaisalmer-camel.jpg'),
     g1: local('jaisalmer-desert.jpg'),
-    g2: local('jaisalmer-dunes.jpg'),
+    g2: local('jaisalmer-fort.jpg'),
     g3: local('jaisalmer-camel.jpg'),
   },
   shimla: {

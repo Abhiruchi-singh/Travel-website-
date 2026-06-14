@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ImageOff } from 'lucide-react'
 import { FALLBACK_IMAGE } from '../../data/imageUrls'
 
@@ -18,6 +18,11 @@ export default function SafeImage({
 }: SafeImageProps) {
   const [currentSrc, setCurrentSrc] = useState(src)
   const [failed, setFailed] = useState(false)
+
+  useEffect(() => {
+    setCurrentSrc(src)
+    setFailed(false)
+  }, [src])
 
   const handleError = () => {
     if (currentSrc !== fallbackSrc) {
