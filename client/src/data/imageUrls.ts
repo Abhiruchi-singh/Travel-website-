@@ -5,7 +5,7 @@ const pex = (id: number, w = 1200, h = 800) =>
 const unsplash = (id: string, w = 1200, h = 800) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`
 
-const local = (name: string) => `/destinations/${name}`
+const local = (name: string) => `/destinations/${name}?v=2`
 
 export const IMG = {
   hero: pex(3581368, 1920, 1080),
