@@ -5,7 +5,7 @@ const pex = (id: number, w = 1200, h = 800) =>
 const unsplash = (id: string, w = 1200, h = 800) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`
 
-const local = (name: string) => `/destinations/${name}?v=2`
+const local = (name: string) => `/destinations/${name}?v=3`
 
 export const IMG = {
   hero: pex(3581368, 1920, 1080),
@@ -17,10 +17,10 @@ export const IMG = {
     g3: pex(1268855, 800, 600),
   },
   jaipur: {
-    main: pex(3581368),
-    g1: pex(2506923, 800, 600),
-    g2: unsplash('1564507592333-c60657eea523', 800, 600),
-    g3: pex(3581368, 800, 600),
+    main: local('jaipur-amber-fort.jpg'),
+    g1: local('jaipur-hawa-mahal.jpg'),
+    g2: local('jaipur-jal-mahal.jpg'),
+    g3: local('jaipur-amber-fort.jpg'),
   },
   manali: {
     main: pex(1365425),
