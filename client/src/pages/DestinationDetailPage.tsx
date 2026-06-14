@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { MapPin, Calendar, Clock, ArrowLeft, Check } from 'lucide-react'
+import SafeImage from '../components/ui/SafeImage'
 import StarRating from '../components/ui/StarRating'
 import HotelCard from '../components/hotels/HotelCard'
 import { getDestinationById } from '../data/destinations'
@@ -22,7 +23,7 @@ export default function DestinationDetailPage() {
   return (
     <div>
       <div className="relative h-72 sm:h-96">
-        <img src={destination.image} alt={destination.name} className="h-full w-full object-cover" />
+        <SafeImage src={destination.image} alt={destination.name} className="h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10">
           <Link to="/destinations" className="mb-4 inline-flex items-center gap-1 text-sm text-white/80 hover:text-white">
@@ -63,7 +64,7 @@ export default function DestinationDetailPage() {
             <h3 className="mt-8 font-display text-2xl font-bold text-slate-800">Gallery</h3>
             <div className="mt-4 grid gap-4 sm:grid-cols-3">
               {destination.gallery.map((img, i) => (
-                <img key={i} src={img} alt={`${destination.name} ${i + 1}`} className="h-48 w-full rounded-xl object-cover" loading="lazy" />
+                <SafeImage key={i} src={img} alt={`${destination.name} ${i + 1}`} className="h-48 w-full rounded-xl object-cover" />
               ))}
             </div>
           </div>
@@ -85,10 +86,6 @@ export default function DestinationDetailPage() {
                   <dd className="font-medium">{destination.duration}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-slate-500">Category</dt>
-                  <dd className="font-medium capitalize">{destination.category.replace('-', ' ')}</dd>
-                </div>
-                <div className="flex justify-between">
                   <dt className="text-slate-500">Hotels Available</dt>
                   <dd className="font-medium">{hotels.length}</dd>
                 </div>
@@ -105,10 +102,7 @@ export default function DestinationDetailPage() {
 
         {hotels.length > 0 && (
           <div className="mt-16">
-            <h2 className="font-display text-3xl font-bold text-slate-800">
-              Hotels in {destination.name}
-            </h2>
-            <p className="mt-2 text-slate-600">Per-night rates with GST — book your perfect stay</p>
+            <h2 className="font-display text-3xl font-bold text-slate-800">Hotels in {destination.name}</h2>
             <div className="mt-8 grid gap-6 sm:grid-cols-2">
               {hotels.map((h) => (
                 <HotelCard key={h.id} hotel={h} />

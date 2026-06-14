@@ -1,6 +1,8 @@
 import { Search, MapPin, Calendar, Users } from 'lucide-react'
 import { useState } from 'react'
 import { destinations } from '../../data/destinations'
+import { IMG } from '../../data/imageUrls'
+import SafeImage from '../ui/SafeImage'
 
 export default function HeroSearch() {
   const [destination, setDestination] = useState('')
@@ -20,8 +22,8 @@ export default function HeroSearch() {
   return (
     <section className="relative min-h-[85vh] flex items-center">
       <div className="absolute inset-0">
-        <img
-          src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1920&h=1080&fit=crop"
+        <SafeImage
+          src={IMG.hero}
           alt="India travel"
           className="h-full w-full object-cover"
         />

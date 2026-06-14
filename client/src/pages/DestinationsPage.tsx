@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useMemo } from 'react'
 import { Search } from 'lucide-react'
 import DestinationCard from '../components/destinations/DestinationCard'
 import { destinations } from '../data/destinations'
@@ -17,14 +17,18 @@ export default function DestinationsPage() {
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState<Destination['category'] | 'all'>('all')
 
-  const filtered = destinations.filter((d) => {
-    const matchSearch =
-      !search ||
-      d.name.toLowerCase().includes(search.toLowerCase()) ||
-      d.state.toLowerCase().includes(search.toLowerCase())
-    const matchCategory = category === 'all' || d.category === category
-    return matchSearch && matchCategory
-  })
+  const filtered = useMemo(
+    () =>
+      destinations.filter((d) => {
+        const matchSearch =
+          !search ||
+          d.name.toLowerCase().includes(search.toLowerCase()) ||
+          d.state.toLowerCase().includes(search.toLowerCase())
+        const matchCategory = category === 'all' || d.category === category
+        return matchSearch && matchCategory
+      }),
+    [search, category]
+  )
 
   return (
     <div className="py-10">
@@ -32,7 +36,7 @@ export default function DestinationsPage() {
         <div className="text-center">
           <h1 className="font-display text-4xl font-bold text-slate-800">Explore India</h1>
           <p className="mx-auto mt-3 max-w-2xl text-slate-600">
-            Discover {destinations.length} breathtaking destinations — from heritage cities to pristine beaches and snow-capped mountains.
+            Discover {destinations.length} breathtaking destinations across India.
           </p>
         </div>
 

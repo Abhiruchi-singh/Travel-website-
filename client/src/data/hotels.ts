@@ -1,4 +1,5 @@
 import type { Hotel } from '../types'
+import { IMG } from './imageUrls'
 
 const defaultRooms = [
   { id: 'standard', name: 'Standard Room', capacity: 2, bedType: 'Queen Bed', priceMultiplier: 1 },
@@ -15,12 +16,8 @@ export const hotels: Hotel[] = [
     city: 'Benaulim',
     state: 'Goa',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1618773928128-c2fed016853a?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.luxury1,
+    gallery: [IMG.hotel.luxury2, IMG.hotel.luxury3, IMG.hotel.pool],
     description: 'A luxurious 5-star beachfront resort offering world-class amenities, private beach access, award-winning spa, and exquisite dining with stunning Arabian Sea views.',
     basePricePerNight: 12500,
     amenities: ['Private Beach', 'Infinity Pool', 'Spa & Wellness', 'Fine Dining', 'Free WiFi', 'Airport Transfer', 'Gym', 'Kids Club'],
@@ -40,11 +37,8 @@ export const hotels: Hotel[] = [
     city: 'Candolim',
     state: 'Goa',
     stars: 4,
-    image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1571008887538-b36bb932f178?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.luxury3,
+    gallery: [IMG.hotel.pool, IMG.hotel.luxury1],
     description: 'Modern 4-star resort near Candolim Beach with contemporary rooms, multiple dining options, and excellent recreational facilities for families and couples.',
     basePricePerNight: 6500,
     amenities: ['Swimming Pool', 'Restaurant & Bar', 'Free WiFi', 'Fitness Center', 'Kids Play Area', 'Room Service', 'Parking'],
@@ -64,11 +58,8 @@ export const hotels: Hotel[] = [
     city: 'Jaipur',
     state: 'Rajasthan',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1584132967334-10e028bd69d7?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.palace,
+    gallery: [IMG.hotel.luxury1, IMG.hotel.luxury2],
     description: 'Former residence of the Maharaja of Jaipur, this iconic palace hotel offers regal luxury with heritage architecture, lush gardens, and impeccable Rajasthani hospitality.',
     basePricePerNight: 28000,
     amenities: ['Heritage Palace', 'Outdoor Pool', 'Spa', 'Multiple Restaurants', 'Butler Service', 'Heritage Tours', 'Free WiFi', 'Valet Parking'],
@@ -88,11 +79,8 @@ export const hotels: Hotel[] = [
     city: 'Jaipur',
     state: 'Rajasthan',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1584132967334-10e028bd69d7?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.luxury2,
+    gallery: [IMG.hotel.palace, IMG.hotel.room],
     description: 'A premium 5-star business and leisure hotel inspired by Rajasthani fortress architecture, featuring elegant rooms, award-winning dining, and a serene spa.',
     basePricePerNight: 9500,
     amenities: ['Swimming Pool', 'Spa', 'Business Center', 'Multiple Restaurants', 'Gym', 'Free WiFi', 'Concierge', 'Banquet Halls'],
@@ -112,11 +100,8 @@ export const hotels: Hotel[] = [
     city: 'Manali',
     state: 'Himachal Pradesh',
     stars: 4,
-    image: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1571008887538-b36bb932f178?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.mountain,
+    gallery: [IMG.hotel.resort, IMG.hotel.luxury1],
     description: 'Mountain-view 4-star resort nestled in pine forests with cozy rooms, heated indoor pool, spa, and easy access to Solang Valley adventure activities.',
     basePricePerNight: 7200,
     amenities: ['Mountain View', 'Heated Pool', 'Spa', 'Restaurant', 'Bonfire Area', 'Free WiFi', 'Adventure Desk', 'Parking'],
@@ -136,11 +121,8 @@ export const hotels: Hotel[] = [
     city: 'Kumarakom',
     state: 'Kerala',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1618773928128-c2fed016853a?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.luxury2,
+    gallery: [IMG.hotel.luxury1, IMG.hotel.pool],
     description: 'Award-winning 5-star heritage resort on the banks of Vembanad Lake, featuring traditional Kerala architecture, houseboat experiences, and Ayurvedic wellness.',
     basePricePerNight: 15800,
     amenities: ['Lake View', 'Houseboat', 'Ayurveda Center', 'Infinity Pool', 'Heritage Villas', 'Free WiFi', 'Multi-cuisine Restaurant', 'Bird Watching'],
@@ -160,11 +142,8 @@ export const hotels: Hotel[] = [
     city: 'Agra',
     state: 'Uttar Pradesh',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1584132967334-10e028bd69d7?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.palace,
+    gallery: [IMG.hotel.luxury1, IMG.hotel.luxury2],
     description: 'Ultra-luxury 5-star hotel with uninterrupted views of the Taj Mahal from every room. Features Mughal-inspired architecture, world-class spa, and exceptional dining.',
     basePricePerNight: 32000,
     amenities: ['Taj Mahal View', 'Spa', 'Fine Dining', 'Butler Service', 'Pool', 'Free WiFi', 'Heritage Walks', 'Luxury Transfers'],
@@ -184,10 +163,8 @@ export const hotels: Hotel[] = [
     city: 'Agra',
     state: 'Uttar Pradesh',
     stars: 4,
-    image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.luxury1,
+    gallery: [IMG.hotel.room, IMG.hotel.luxury2],
     description: 'Elegant 4-star hotel offering partial Taj Mahal views, comfortable accommodations, and excellent value for heritage travelers visiting Agra.',
     basePricePerNight: 5800,
     amenities: ['Taj View (select rooms)', 'Restaurant', 'Pool', 'Free WiFi', 'Travel Desk', 'Parking', 'Room Service'],
@@ -207,11 +184,8 @@ export const hotels: Hotel[] = [
     city: 'Rishikesh',
     state: 'Uttarakhand',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.spa,
+    gallery: [IMG.hotel.luxury2, IMG.hotel.spa],
     description: 'World-renowned 5-star wellness retreat in the Himalayan foothills offering holistic Ayurveda, yoga, spa therapies, and gourmet wellness cuisine.',
     basePricePerNight: 22000,
     amenities: ['Ayurveda Spa', 'Yoga Pavilion', 'Himalayan Views', 'Organic Restaurant', 'Meditation Hall', 'Free WiFi', 'Nature Trails', 'Viceregal Palace'],
@@ -231,10 +205,8 @@ export const hotels: Hotel[] = [
     city: 'Darjeeling',
     state: 'West Bengal',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1571008887538-b36bb932f178?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.mountain,
+    gallery: [IMG.hotel.resort],
     description: 'Heritage 5-star hotel in a restored colonial mansion offering panoramic Kanchenjunga views, tea lounge, spa, and authentic Darjeeling hospitality.',
     basePricePerNight: 11200,
     amenities: ['Mountain View', 'Heritage Property', 'Tea Lounge', 'Spa', 'Restaurant', 'Free WiFi', 'Fireplace Lounge', 'Garden'],
@@ -254,10 +226,8 @@ export const hotels: Hotel[] = [
     city: 'Havelock Island',
     state: 'Andaman & Nicobar',
     stars: 4,
-    image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.beach,
+    gallery: [IMG.hotel.luxury1],
     description: 'Beachfront 4-star resort on Havelock Island near Radhanagar Beach, offering water sports, diving packages, and tropical island luxury.',
     basePricePerNight: 8900,
     amenities: ['Beachfront', 'Scuba Diving Center', 'Pool', 'Restaurant & Bar', 'Water Sports', 'Free WiFi', 'Island Tours', 'Spa'],
@@ -277,10 +247,8 @@ export const hotels: Hotel[] = [
     city: 'Varanasi',
     state: 'Uttar Pradesh',
     stars: 5,
-    image: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1584132967334-10e028bd69d7?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.palace,
+    gallery: [IMG.hotel.room],
     description: 'Heritage 5-star palace hotel on the banks of the Ganges, offering ghat views, traditional architecture, rooftop dining, and authentic Banarasi experiences.',
     basePricePerNight: 14500,
     amenities: ['Ganges View', 'Heritage Palace', 'Rooftop Restaurant', 'Spa', 'Boat Jetty', 'Free WiFi', 'Cultural Programs', 'Yoga Deck'],
@@ -300,10 +268,8 @@ export const hotels: Hotel[] = [
     city: 'Leh',
     state: 'Ladakh',
     stars: 4,
-    image: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1571008887538-b36bb932f178?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.mountain,
+    gallery: [IMG.hotel.resort],
     description: 'Premium 4-star hotel in Leh with Ladakhi-inspired architecture, mountain views, oxygen-enriched rooms, and expert local tour arrangements.',
     basePricePerNight: 9800,
     amenities: ['Mountain View', 'Oxygen Support', 'Restaurant', 'Travel Desk', 'Free WiFi', 'Parking', 'Gift Shop', 'Conference Room'],
@@ -323,10 +289,8 @@ export const hotels: Hotel[] = [
     city: 'Calangute',
     state: 'Goa',
     stars: 3,
-    image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.budget,
+    gallery: [IMG.hotel.budget2],
     description: 'Budget-friendly 3-star hotel near Calangute Beach, perfect for backpackers and budget travelers seeking clean, comfortable stays with essential amenities.',
     basePricePerNight: 2800,
     amenities: ['Free WiFi', 'AC Rooms', 'Restaurant', 'Travel Desk', 'Parking', '24/7 Reception', 'Laundry Service'],
@@ -349,10 +313,8 @@ export const hotels: Hotel[] = [
     city: 'Manali',
     state: 'Himachal Pradesh',
     stars: 3,
-    image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&h=800&fit=crop',
-    gallery: [
-      'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&h=600&fit=crop',
-    ],
+    image: IMG.hotel.budget,
+    gallery: [IMG.hotel.budget2],
     description: 'Comfortable 3-star hotel with mountain views, ideal for budget travelers exploring Manali\'s natural beauty and adventure activities.',
     basePricePerNight: 3200,
     amenities: ['Mountain View', 'Free WiFi', 'Restaurant', 'Room Heater', 'Parking', 'Travel Desk', 'Hot Water 24/7'],
@@ -375,10 +337,6 @@ export function getHotelById(id: string): Hotel | undefined {
 
 export function getHotelsByDestination(destinationId: string): Hotel[] {
   return hotels.filter((h) => h.destinationId === destinationId)
-}
-
-export function getHotelsByStars(stars: number): Hotel[] {
-  return hotels.filter((h) => h.stars === stars)
 }
 
 export function filterHotels(options: {

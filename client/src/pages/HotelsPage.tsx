@@ -30,7 +30,7 @@ export default function HotelsPage() {
         <div className="text-center">
           <h1 className="font-display text-4xl font-bold text-slate-800">Hotels in India</h1>
           <p className="mx-auto mt-3 max-w-2xl text-slate-600">
-            Browse premium 3, 4 & 5-star hotels with transparent per-night pricing including GST and service charges.
+            Browse premium 3, 4 & 5-star hotels with transparent per-night pricing including GST.
           </p>
         </div>
 

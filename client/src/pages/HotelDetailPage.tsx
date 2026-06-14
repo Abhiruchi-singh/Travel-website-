@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { MapPin, Clock, Check, Wifi, ArrowLeft, Shield } from 'lucide-react'
+import SafeImage from '../components/ui/SafeImage'
 import StarRating from '../components/ui/StarRating'
 import PriceBreakdownCard from '../components/ui/PriceBreakdownCard'
 import { getHotelById } from '../data/hotels'
@@ -20,7 +21,7 @@ export default function HotelDetailPage() {
   return (
     <div>
       <div className="relative h-72 sm:h-[28rem]">
-        <img src={hotel.image} alt={hotel.name} className="h-full w-full object-cover" />
+        <SafeImage src={hotel.image} alt={hotel.name} className="h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10">
           <Link to="/hotels" className="mb-4 inline-flex items-center gap-1 text-sm text-white/80 hover:text-white">
@@ -51,7 +52,7 @@ export default function HotelDetailPage() {
               <h2 className="font-display text-2xl font-bold text-slate-800">Gallery</h2>
               <div className="mt-4 grid gap-4 sm:grid-cols-3">
                 {hotel.gallery.map((img, i) => (
-                  <img key={i} src={img} alt={`${hotel.name} ${i + 1}`} className="h-44 w-full rounded-xl object-cover" loading="lazy" />
+                  <SafeImage key={i} src={img} alt={`${hotel.name} ${i + 1}`} className="h-44 w-full rounded-xl object-cover" />
                 ))}
               </div>
             </section>
@@ -87,9 +88,7 @@ export default function HotelDetailPage() {
                   <div key={room.id} className="flex flex-col justify-between gap-4 rounded-xl border border-slate-200 p-5 sm:flex-row sm:items-center">
                     <div>
                       <h3 className="font-semibold text-slate-800">{room.name}</h3>
-                      <p className="text-sm text-slate-500">
-                        {room.bedType} · Up to {room.capacity} guests
-                      </p>
+                      <p className="text-sm text-slate-500">{room.bedType} · Up to {room.capacity} guests</p>
                     </div>
                     <PriceBreakdownCard
                       basePricePerNight={hotel.basePricePerNight}
@@ -111,34 +110,28 @@ export default function HotelDetailPage() {
           </div>
 
           <div>
-            <div className="sticky top-24 space-y-4">
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-                <PriceBreakdownCard basePricePerNight={hotel.basePricePerNight} />
-                <dl className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-sm">
-                  <div className="flex justify-between">
-                    <dt className="text-slate-500">Check-in</dt>
-                    <dd className="flex items-center gap-1 font-medium">
-                      <Clock className="h-3.5 w-3.5" /> {hotel.checkIn}
-                    </dd>
-                  </div>
-                  <div className="flex justify-between">
-                    <dt className="text-slate-500">Check-out</dt>
-                    <dd className="flex items-center gap-1 font-medium">
-                      <Clock className="h-3.5 w-3.5" /> {hotel.checkOut}
-                    </dd>
-                  </div>
-                  <div className="flex justify-between">
-                    <dt className="text-slate-500">Star Rating</dt>
-                    <dd className="font-medium">{hotel.stars} Star</dd>
-                  </div>
-                </dl>
-                <Link
-                  to={`/book/${hotel.id}`}
-                  className="mt-6 block rounded-xl bg-brand-600 py-3.5 text-center text-sm font-semibold text-white transition hover:bg-brand-700"
-                >
-                  Book This Hotel
-                </Link>
-              </div>
+            <div className="sticky top-24 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <PriceBreakdownCard basePricePerNight={hotel.basePricePerNight} />
+              <dl className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-sm">
+                <div className="flex justify-between">
+                  <dt className="text-slate-500">Check-in</dt>
+                  <dd className="flex items-center gap-1 font-medium">
+                    <Clock className="h-3.5 w-3.5" /> {hotel.checkIn}
+                  </dd>
+                </div>
+                <div className="flex justify-between">
+                  <dt className="text-slate-500">Check-out</dt>
+                  <dd className="flex items-center gap-1 font-medium">
+                    <Clock className="h-3.5 w-3.5" /> {hotel.checkOut}
+                  </dd>
+                </div>
+              </dl>
+              <Link
+                to={`/book/${hotel.id}`}
+                className="mt-6 block rounded-xl bg-brand-600 py-3.5 text-center text-sm font-semibold text-white transition hover:bg-brand-700"
+              >
+                Book This Hotel
+              </Link>
             </div>
           </div>
         </div>

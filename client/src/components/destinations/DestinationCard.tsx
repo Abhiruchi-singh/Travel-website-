@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { MapPin, Clock, Calendar } from 'lucide-react'
 import type { Destination } from '../../types'
 import StarRating from '../ui/StarRating'
+import SafeImage from '../ui/SafeImage'
 
 const categoryLabels: Record<Destination['category'], string> = {
   heritage: 'Heritage',
@@ -23,11 +24,10 @@ export default function DestinationCard({ destination }: DestinationCardProps) {
       className="group card-hover overflow-hidden rounded-2xl bg-white shadow-md"
     >
       <div className="relative h-56 overflow-hidden">
-        <img
+        <SafeImage
           src={destination.image}
           alt={destination.name}
           className="h-full w-full object-cover transition duration-500 group-hover:scale-110"
-          loading="lazy"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-brand-700">

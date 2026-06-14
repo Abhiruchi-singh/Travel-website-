@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { MapPin, Wifi, Coffee, Check } from 'lucide-react'
 import type { Hotel } from '../../types'
+import SafeImage from '../ui/SafeImage'
 import StarRating from '../ui/StarRating'
 import PriceBreakdownCard from '../ui/PriceBreakdownCard'
 
@@ -12,11 +13,10 @@ export default function HotelCard({ hotel }: HotelCardProps) {
   return (
     <div className="card-hover overflow-hidden rounded-2xl bg-white shadow-md">
       <div className="relative h-52 overflow-hidden">
-        <img
+        <SafeImage
           src={hotel.image}
           alt={hotel.name}
           className="h-full w-full object-cover transition duration-500 hover:scale-105"
-          loading="lazy"
         />
         <div className="absolute left-4 top-4 flex items-center gap-1 rounded-full bg-white/95 px-3 py-1">
           <StarRating rating={hotel.rating} stars={hotel.stars} size="sm" />

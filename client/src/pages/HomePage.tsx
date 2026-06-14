@@ -34,12 +34,6 @@ export default function HomePage() {
               <DestinationCard key={d.id} destination={d} />
             ))}
           </div>
-          <Link
-            to="/destinations"
-            className="mt-6 flex items-center justify-center gap-1 text-sm font-semibold text-brand-600 sm:hidden"
-          >
-            View All Destinations <ArrowRight className="h-4 w-4" />
-          </Link>
         </div>
       </section>
 
